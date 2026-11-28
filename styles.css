@@ -91,3 +91,17 @@ body{font-size:16px}
 .welcome-side:after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;z-index:0;background:url('assets/mahakal.jpg') center 30%/cover no-repeat;opacity:.22;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 45%);mask-image:linear-gradient(to bottom,transparent,#000 45%)}
 .welcome-side:before{content:"Together we care, Together we heal";position:absolute;left:36px;right:36px;bottom:34px;z-index:1;font:700 italic 18px/1.4 Manrope,sans-serif;color:#ffffffd9;border-left:3px solid var(--gold);padding-left:14px}
 @media(max-width:900px){.welcome-side{min-height:420px}.welcome-side:before{font-size:15px;left:24px;right:24px;bottom:24px}}
+
+/* ===== FIX 3: Footer - "Conference managed by An Event With Us" box ===== */
+.pco-credit{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:26px 0 20px;padding:16px 20px;border:1px solid #ffffff1f;border-radius:16px;background:linear-gradient(100deg,#ffffff0d,#ffffff04)}
+.pco-link{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit}
+.pco-logo{width:58px;height:58px;flex:none;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 0 0 3px #d9a94d55;transition:transform .3s}
+.pco-logo img{width:100%;height:100%;object-fit:contain;padding:4px;box-sizing:border-box}
+.pco-link:hover .pco-logo{transform:rotate(-6deg) scale(1.06)}
+.pco-text small,.pco-text b,.pco-text em{display:block}
+.pco-text small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8fa9c9;font-weight:700}
+.pco-text b{font-family:Manrope,sans-serif;font-size:18px;color:#fff;margin:2px 0}
+.pco-text em{font-size:12px;color:#d9a94d;font-style:italic}
+.pco-contact{display:flex;gap:10px;align-items:center;font-size:13px;color:#8fa9c9}
+.pco-contact a{color:#e4ecf7;text-decoration:none;font-weight:600}.pco-contact a:hover{color:#d9a94d}
+@media(max-width:520px){.pco-credit{flex-direction:column;align-items:flex-start}}
