@@ -77,49 +77,12 @@ body{font-size:16px}
 .mahakal .visit-photo{background-image:url('assets/mahakal.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Mahakaleshwar_Temple%2C_Ujjain.jpg/1280px-Mahakaleshwar_Temple%2C_Ujjain.jpg'),linear-gradient(150deg,#f28c28,#9c3b12)!important;background-position:center 20%!important}
 .ramghat .visit-photo{background-image:url('assets/ram-ghat.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Ram_Ghat%2C_Ujjain_01.jpg/1280px-Ram_Ghat%2C_Ujjain_01.jpg'),linear-gradient(150deg,#42a5df,#0b2c61)!important}
 .mahakallok .visit-photo{background-image:url('assets/mahakal-lok.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Mahakal_Lok_ujjain.jpg/1280px-Mahakal_Lok_ujjain.jpg'),linear-gradient(150deg,#d9a94d,#7a4e12)!important}
-.countdown b{font-variant-numeric:tabular-nums}@media(max-width:520px){.countdown{gap:9px;flex-wrap:wrap}.countdown>div{min-width:44px;padding-left:9px}}
-/* PCO credit */
-.pco-credit{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:26px 0 20px;padding:16px 20px;border:1px solid #ffffff1f;border-radius:16px;background:linear-gradient(100deg,#ffffff0d,#ffffff04)}
-.pco-link{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit}
-.pco-logo{width:58px;height:58px;flex:none;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 0 0 3px #d9a94d55;transition:transform .3s}
-.pco-logo img{width:100%;height:100%;object-fit:contain;padding:4px;box-sizing:border-box}
-.pco-link:hover .pco-logo{transform:rotate(-6deg) scale(1.06)}
-.pco-text small,.pco-text b,.pco-text em{display:block}
-.pco-text small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8fa9c9;font-weight:700}
-.pco-text b{font-family:Manrope,sans-serif;font-size:18px;color:#fff;margin:2px 0}
-.pco-text em{font-size:12px;color:#d9a94d;font-style:italic}
-.pco-contact{display:flex;gap:10px;align-items:center;font-size:13px;color:#8fa9c9}
-.pco-contact a{color:#e4ecf7;text-decoration:none;font-weight:600}.pco-contact a:hover{color:#d9a94d}
-@media(max-width:520px){.pco-credit{flex-direction:column;align-items:flex-start}}
-/* welcome heading spacing fix */
-.welcome-card{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
-.welcome-side h2.welcome-title{font-size:clamp(36px,3.6vw,50px);line-height:1.12;letter-spacing:-.015em;word-spacing:.06em;margin:18px 0 0}
-.welcome-title span{display:block}
-.welcome-title .l1{color:#fff}.welcome-title .l2{color:#9fd0ff}
-@media(min-width:901px){.welcome-title span{white-space:nowrap}}
-@media(max-width:900px){.welcome-card{grid-template-columns:minmax(0,1fr)}}
-/* about heading: logo above title on small screens, calmer letter-spacing everywhere */
-h2{letter-spacing:-.03em}
-@media(max-width:800px){
-  .about-heading-row{flex-direction:column;align-items:flex-start;gap:14px;margin:14px 0 18px}
-  .about-heading-row h2{font-size:clamp(30px,7.2vw,42px)!important;line-height:1.12}
-  .about-heading-logo{width:60px;height:60px;flex-basis:auto}
-}
-/* wider, balanced section headings at every zoom level */
-.section-heading{max-width:880px}
-.section-heading.center p{max-width:640px}
-.section h2,.about-heading-row h2,.programme-intro h2{text-wrap:balance}
-/* ===== FINAL LOCK: section heading sizes ===== */
-html body .section h2{font-size:clamp(32px,3.6vw,50px)!important;line-height:1.1!important;letter-spacing:-.03em!important}
-html body .welcome-side h2.welcome-title{font-size:clamp(34px,3.4vw,48px)!important}
-html body .programme-intro h2{font-size:clamp(32px,3.4vw,46px)!important}
-@media(max-width:520px){html body .section h2{font-size:32px!important}}
 
 /* ===== FIX 1: About heading - logo heading ke starting me (same line) ===== */
-html body #about .about-heading-row{display:flex!important;flex-direction:row!important;align-items:center!important;gap:16px!important;margin:16px 0 20px!important}
-html body #about .about-heading-logo{width:64px!important;height:64px!important;flex:0 0 64px!important}
-html body #about .about-heading-row h2{flex:1!important;min-width:0!important;margin:0!important;font-size:clamp(32px,3.2vw,46px)!important;line-height:1.1!important}
-@media(max-width:520px){html body #about .about-heading-logo{width:50px!important;height:50px!important;flex-basis:50px!important}html body #about .about-heading-row h2{font-size:28px!important}}
+#about .about-heading-row{display:flex;flex-direction:row;align-items:center;gap:16px;margin:16px 0 20px}
+#about .about-heading-logo{width:64px;height:64px;flex:0 0 64px}
+#about .about-heading-row h2{flex:1;min-width:0;margin:0;font-size:clamp(32px,3.2vw,46px);line-height:1.1}
+@media(max-width:520px){#about .about-heading-logo{width:50px;height:50px;flex-basis:50px}#about .about-heading-row h2{font-size:28px}}
 
 /* ===== FIX 2: Welcome left panel ka khali gap ===== */
 .welcome-side{position:relative;overflow:hidden;justify-content:flex-start}
