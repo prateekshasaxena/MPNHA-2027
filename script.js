@@ -32,5 +32,5 @@ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entr
 
 // Live countdown to the published conference date (local browser time).
 const targetDate=new Date('2027-01-10T09:00:00+05:30').getTime();
-function updateCountdown(){const diff=Math.max(0,targetDate-Date.now());const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000);const values={'cd-days':d,'cd-hours':h,'cd-minutes':m};Object.entries(values).forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.textContent=String(value).padStart(2,'0')});}
-updateCountdown();setInterval(updateCountdown,60000);
+function updateCountdown(){const diff=Math.max(0,targetDate-Date.now());const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),sec=Math.floor(diff%60000/1000);const values={'cd-days':d,'cd-hours':h,'cd-minutes':m,'cd-seconds':sec};Object.entries(values).forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.textContent=String(value).padStart(2,'0')});}
+updateCountdown();setInterval(updateCountdown,1000);

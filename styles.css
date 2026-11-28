@@ -77,3 +77,4 @@ body{font-size:16px}
 .mahakal .visit-photo{background-image:url('assets/mahakal.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Mahakaleshwar_Temple%2C_Ujjain.jpg/1280px-Mahakaleshwar_Temple%2C_Ujjain.jpg'),linear-gradient(150deg,#f28c28,#9c3b12)!important;background-position:center 20%!important}
 .ramghat .visit-photo{background-image:url('assets/ram-ghat.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Ram_Ghat%2C_Ujjain_01.jpg/1280px-Ram_Ghat%2C_Ujjain_01.jpg'),linear-gradient(150deg,#42a5df,#0b2c61)!important}
 .mahakallok .visit-photo{background-image:url('assets/mahakal-lok.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Mahakal_Lok_ujjain.jpg/1280px-Mahakal_Lok_ujjain.jpg'),linear-gradient(150deg,#d9a94d,#7a4e12)!important}
+.countdown b{font-variant-numeric:tabular-nums}@media(max-width:520px){.countdown{gap:9px;flex-wrap:wrap}.countdown>div{min-width:44px;padding-left:9px}}
