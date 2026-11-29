@@ -105,3 +105,22 @@ body{font-size:16px}
 .pco-contact{display:flex;gap:10px;align-items:center;font-size:13px;color:#8fa9c9}
 .pco-contact a{color:#e4ecf7;text-decoration:none;font-weight:600}.pco-contact a:hover{color:#d9a94d}
 @media(max-width:520px){.pco-credit{flex-direction:column;align-items:flex-start}}
+
+/* ===== FIX 4: Brochure download section ===== */
+.brochure-section{background:#fff}
+.brochure-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1000px;margin:auto}
+.brochure-card{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.brochure-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.brochure-cover{position:relative;display:block;background:var(--pale);padding:18px;overflow:hidden}
+.brochure-cover img{display:block;width:100%;aspect-ratio:600/853;object-fit:cover;object-position:top;border-radius:8px;box-shadow:0 12px 30px #0b2c6133;transition:transform .5s}
+.brochure-card:hover .brochure-cover img{transform:scale(1.04) rotate(-1deg)}
+.brochure-badge{position:absolute;left:10px;top:10px;background:var(--red);color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:5px;box-shadow:0 6px 14px #e31b2340}
+.brochure-info{padding:26px 24px;display:flex;flex-direction:column}
+.brochure-info>span{font-size:11px;letter-spacing:.14em;color:var(--red);font-weight:800}
+.brochure-info h3{font-family:Manrope,sans-serif;color:var(--navy);font-size:22px;line-height:1.25;margin:8px 0}
+.brochure-info p{font-size:14px;color:var(--muted);line-height:1.65;margin:0 0 10px}
+.brochure-info small{font-size:12px;color:#8a99ad;font-weight:700}
+.brochure-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:18px}
+.brochure-actions .btn{gap:10px;padding:12px 16px;flex:1 1 auto}
+@media(max-width:900px){.brochure-grid{grid-template-columns:minmax(0,1fr);max-width:560px}}
+@media(max-width:520px){.brochure-card{grid-template-columns:minmax(0,1fr)}.brochure-cover{padding:16px 16px 0}.brochure-cover img{max-width:220px;margin:auto}.brochure-actions .btn{flex:1}}
